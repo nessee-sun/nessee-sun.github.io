@@ -32,6 +32,17 @@
       by: Graham Kerr
       # link: 
 
+- id: Solar-models
+  title: Numerical Modelling for Solar Flare Research
+  description: >-
+    An overview of numerical modelling regimes, and some commonly used codes in flare research. 
+  items:
+    - title: "Solar Flare Modelling"
+      type: slides
+      by: "Alexander Russell"
+      link: https://drive.google.com/uc?export=download&id=1V7xfcGxCbb0JZxo2lv-M7mvWYl2W2GJD
+  
+
 - id: Sunpy-Intro
   title: Introduction to Sunpy 
   description: >-
